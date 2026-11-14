@@ -1,0 +1,81 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import schoolImage from '../../assets/news/bildung_fuers_21_jahrhundert.jpg';
+
+const reports = (await getCollection('ticker'))
+  .filter((entry) => entry.id.startsWith('schulcampus/'))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const renderedReports = await Promise.all(reports.map(async (report) => ({
+  report,
+  Content: (await render(report)).Content,
+})));
+---
+
+<Layout
+  title="Ticker Schulneubau | Volt Fraktion Leichlingen"
+  description="Chronologische Berichte zum Neubau des Leichlinger Schulzentrums und zu den Sitzungen des Sonderausschusses Schulneubau."
+>
+  <div class="container section ticker-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <span><a href="/">Startseite</a></span>
+      <strong>Ticker Schulneubau</strong>
+    </nav>
+
+    <header class="ticker-header">
+      <div class="ticker-intro">
+        <span class="badge badge-primary">Schulzentrum Leichlingen</span>
+        <h1>Ticker Schulneubau</h1>
+        <p class="lead">Wie geht es mit dem Neubau unseres Schulzentrums weiter? Hier halten wir die wichtigsten Entwicklungsschritte und Entscheidungen chronologisch fest.</p>
+      </div>
+      <Image src={schoolImage} alt="Symbolbild zum Thema Bildung und Schulentwicklung" class="ticker-image" />
+    </header>
+
+    <section class="committee-intro" aria-labelledby="sas-heading">
+      <h2 id="sas-heading">Sonderausschuss Schulneubau (SAS)</h2>
+      <p>Der SAS begleitet den Planungsprozess für das gesamte Neubauprojekt der beiden weiterführenden Schulen am Hammer: der Sekundarschule und des Gymnasiums Leichlingen. Dazu gehören auch die Mensa, die hochwassergeschädigte Sporthalle und die Aula. Wichtige Schritte können im Ausschuss zeitnah entschieden werden, um die Umsetzung der Neubauten zu beschleunigen.</p>
+      <p>Der Ausschuss wird von der Stadtverwaltung geleitet. Die Ausschussmitglieder wurden von allen Parteien benannt. Außerdem nehmen die Schulleitungen beider Schulen sowie Schülervertreterinnen und Schülervertreter teil.</p>
+    </section>
+
+    <section class="timeline" aria-label="Berichte aus den Ausschusssitzungen">
+      {renderedReports.map(({ report, Content }) => (
+        <article class="timeline-entry">
+          <div class="timeline-date"><time datetime={report.data.date.toISOString()}>{report.data.date.toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}</time></div>
+          <div class="timeline-content">
+            <h2>{report.data.title}</h2>
+            <div class="prose-page"><Content /></div>
+            {report.data.detailLink && <a class="detail-link" href={report.data.detailLink}>Ausführlichen Bericht lesen →</a>}
+          </div>
+        </article>
+      ))}
+    </section>
+  </div>
+</Layout>
+
+<style>
+  .ticker-page { max-width: 1000px; }
+  .ticker-header { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; margin: 2.5rem 0 4rem; }
+  .ticker-intro h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); margin: 0.75rem 0 1rem; }
+  .lead { font-size: 1.2rem; color: var(--text-secondary); }
+  .ticker-image { width: 100%; max-height: 320px; object-fit: cover; box-shadow: var(--shadow-md); }
+  .committee-intro { padding: 2rem 2.25rem 1rem; margin-bottom: 4rem; background: var(--bg-secondary); border-left: 6px solid var(--volt-purple); }
+  .committee-intro h2 { font-size: 1.7rem; }
+  .timeline { border-left: 3px solid var(--volt-purple-light); margin-left: 0.55rem; }
+  .timeline-entry { position: relative; padding: 0 0 3.5rem 2rem; }
+  .timeline-entry::before { content: ''; position: absolute; left: -0.55rem; top: 0.25rem; width: 0.8rem; height: 0.8rem; border: 4px solid #fff; border-radius: 50%; background: var(--volt-red); box-sizing: content-box; }
+  .timeline-date { color: var(--volt-red); font-weight: 700; margin-bottom: 0.5rem; }
+  .timeline-content h2 { font-size: 1.7rem; margin-bottom: 1rem; }
+  .timeline-content :global(h3) { font-size: 1.15rem; margin: 1.25rem 0 0.35rem; }
+  .timeline-content :global(p) { margin-bottom: 0.75rem; }
+  .timeline-content :global(ol), .timeline-content :global(ul) { margin: 0 0 1.5rem; padding-left: 1.5rem; color: var(--text-secondary); }
+  .timeline-content :global(li) { padding-left: 0.25rem; margin-bottom: 0.5rem; }
+  .timeline-content :global(li::marker) { color: var(--volt-purple); font-weight: 700; }
+  .detail-link { display: inline-flex; margin-top: 0.5rem; font-weight: 700; }
+  @media (max-width: 700px) {
+    .ticker-header { grid-template-columns: 1fr; gap: 1rem; }
+    .ticker-image { max-height: 240px; }
+    .committee-intro { padding: 1.5rem 1.25rem 0.5rem; }
+    .timeline-entry { padding-left: 1.25rem; }
+  }
+</style>

@@ -24,6 +24,12 @@ const latestMotions = allMotions
 ---
 
 <Layout title="Volt Fraktion Stadtrat Leichlingen | Startseite">
+  <a class="school-ticker-banner" href="/ticker">
+    <span class="ticker-banner-label">Schulneubau Leichlingen</span>
+    <span>Alle Entwicklungen im Ticker verfolgen</span>
+    <span class="ticker-banner-arrow" aria-hidden="true">→</span>
+  </a>
+
   <!-- Hero Component -->
   <Hero 
     badge="Kommunalpolitik neu denken"
@@ -134,6 +140,43 @@ const latestMotions = allMotions
 </Layout>
 
 <style>
+  .school-ticker-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    padding: 1rem 1.5rem;
+    background: var(--volt-red);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    text-align: center;
+    transition: background-color var(--transition-fast);
+  }
+
+  .school-ticker-banner:hover {
+    color: #ffffff;
+    background: #c8320d;
+  }
+
+  .ticker-banner-label {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .ticker-banner-arrow {
+    font-size: 1.35rem;
+    line-height: 1;
+  }
+
+  @media (max-width: 560px) {
+    .school-ticker-banner {
+      flex-wrap: wrap;
+      gap: 0.25rem 0.6rem;
+      padding: 0.85rem 1rem;
+    }
+  }
+
   /* Section Headers */
   .section-header {
     text-align: center;

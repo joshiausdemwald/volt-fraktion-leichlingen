@@ -47,9 +47,19 @@ const motionsCollection = defineCollection({
   }),
 });
 
+const tickerCollection = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    date: z.date(),
+    detailLink: z.string().optional(),
+  }),
+});
+
 export const collections = {
   news: newsCollection,
   members: membersCollection,
   topics: topicsCollection,
   motions: motionsCollection,
+  ticker: tickerCollection,
 };
