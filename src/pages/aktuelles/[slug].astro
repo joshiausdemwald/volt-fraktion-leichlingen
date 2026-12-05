@@ -182,11 +182,21 @@ const formattedDate = new Date(entry.data.date).toLocaleDateString('de-DE', {
   }
 
   .prose :global(blockquote) {
-    padding: 1rem 1.5rem;
+    padding: 1.25rem 1.5rem;
     margin: 2rem 0;
-    font-style: italic;
+    border-left: 4px solid #8b5cf6;
+    border-radius: 0.75rem;
+    font-style: normal;
     color: var(--text-primary);
-    background-color: var(--bg-secondary);
+    background: linear-gradient(110deg, rgba(139, 92, 246, 0.13), rgba(139, 92, 246, 0.045));
+  }
+
+  .prose :global(blockquote p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .prose :global(blockquote strong) {
+    color: #7c3aed;
   }
 
   .prose :global(strong) {
