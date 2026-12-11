@@ -3,7 +3,7 @@
 title: "Volt im Sozialausschuss: Kultur, gesunde Schulen und Familien im Blick"
 date: 2026-11-14
 summary: "Neues aus dem SBKS Ausschuss vom 12.11.2026"
-image: "../../assets/news/bildung_fuers_21_jahrhundert.jpg"
+image: "../../assets/news/bildung_fuers_21_jahrhundert-corrected.jpg"
 tags: ["Volt", "Leichlingen", "Schulzentrum", "Kulturprogramm", "Jugendhilfe"]
 featured: true
 

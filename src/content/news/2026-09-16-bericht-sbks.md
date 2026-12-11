@@ -3,7 +3,7 @@
 title: "Volt im Sozialausschuss: Kultur, gesunde Schulen und Familien im Blick"
 date: 2026-09-16
 summary: "In der Sitzung des Ausschusses für Soziales, Bildung, Kultur und Sport standen wichtige Themen für Leichlingen auf der Tagesordnung."
-image: "../../assets/news/bildung_fuers_21_jahrhundert.jpg"
+image: "../../assets/news/bildung_fuers_21_jahrhundert-corrected.jpg"
 tags: ["Volt", "Leichlingen", "Schulzentrum", "Kulturprogramm", "Jugendhilfe"]
 featured: true
 

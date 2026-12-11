@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
-import schoolImage from '../../assets/news/bildung_fuers_21_jahrhundert.jpg';
+import schoolImage from '../../assets/news/bildung_fuers_21_jahrhundert-corrected.jpg';
 
 const reports = (await getCollection('ticker'))
   .filter((entry) => entry.id.startsWith('schulcampus/'))
