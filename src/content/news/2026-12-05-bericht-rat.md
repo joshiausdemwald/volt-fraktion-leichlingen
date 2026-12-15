@@ -41,7 +41,7 @@ In der Einwohnerfragestunde wurden verschiedene Themen angesprochen:
 
 **Haushalt und Personalkosten**
 
-Ein Bürger kritisierte die angespannte Haushaltslage und hinterfragte die geplante Erhöhung der Grundsteuer B. Er wollte wissen, welche konkreten Maßnahmen zur Haushaltskonsolidierung vorgesehen sind und warum die Personalkosten in den vergangenen Jahren so stark gestiegen sind.
+Ein Bürger kritisierte die angespannte Haushaltslage und hinterfragte die letzte Erhöhung der Grundsteuer B. Er wollte wissen, welche konkreten Maßnahmen zur Haushaltskonsolidierung vorgesehen sind und warum die Personalkosten in den vergangenen Jahren so stark gestiegen sind.
 
 Der Bürgermeister verwies auf die geplante Sondersitzung zur Haushaltskonsolidierung am 15\. Dezember. Auch das Kostencontrolling soll dort thematisiert werden.
 
@@ -131,7 +131,7 @@ Die Grünen hatten eine Resolution eingebracht, mit der sich Leichlingen dem gem
 
 Mit der Resolution positioniert sich die Stadt innerhalb der regionalen Diskussion um die Zukunft der Autobahn und die Auswirkungen eines möglichen Ausbaus.
 
-Die Resolution wurde von SPD, Grünen und Volt unterstützt. CDU und AfD stimmten dagegen, weitere Ratsmitglieder enthielten sich.
+Volt unterstützt die Resolution.
 
 > 💡 **Volt-Position**  
 > Volt unterstützt den gemeinsamen regionalen Vorstoß. Uns ist wichtig, die Auswirkungen eines weiteren Autobahnausbaus auf die Menschen, die Umwelt und die Lebensqualität in unserer Region zu bedenken.
