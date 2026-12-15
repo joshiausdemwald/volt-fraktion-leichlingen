@@ -5,7 +5,7 @@ date: 2026-07-24
 summary: "Volt unterstützt den gemeinsamen Antrag für ein Quartiersparkhaus am neuen Schulzentrum, spricht sich jedoch für die Prüfung alternativer Standorte auf bereits versiegelten Flächen aus."
 image: "../../assets/news/parkhaus.png"
 tags: ["Volt", "Leichlingen", "Quartiersparkhaus", "Schulzentrum", "Mobilität", "Stadtentwicklung"]
-featured: true
+featured: false
 
 ---
 

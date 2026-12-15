@@ -5,7 +5,7 @@ date: 2026-10-09
 summary: "In der Ratssitzung am 7. Oktober standen wichtige Fragen zur städtischen Haushaltslage, zur Stellplatzsatzung und zur Unterbringung von Geflüchteten auf der Tagesordnung. Volt brachte eigene Vorschläge ein und beteiligte sich an den Diskussionen über die zukünftige Entwicklung Leichlingens."
 image: "../../assets/news/alexander-dernbach.png"
 tags: ["Volt", "Leichlingen", "Schulzentrum", "Haushalt", "Hallenbad"]
-featured: true
+featured: false
 
 ---
 
